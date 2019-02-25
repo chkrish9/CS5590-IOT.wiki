@@ -8,6 +8,9 @@
 1.To perform all examples that are taught during the lecture.
 2.To create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc
 
+## Wiki
+https://github.com/chkrish9/CS5590-IOT/wiki/ICP5/
+
 ## Approach/Method   
 First we need to design the flow. Here I designed an whether information system which will push from an MQTT server which will trigger the openweathermaps api and get the weather details from it. One we got the image we will customize the input and display the result to debug and twitter.    
 
