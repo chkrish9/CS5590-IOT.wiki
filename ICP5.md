@@ -28,10 +28,15 @@ Twitter
 ![](https://github.com/chkrish9/CS5590-IOT/blob/master/ICP5/twitter.PNG)
 ## Workflow    
 1.Publish a message from MQTT server.
+
 2.It will call openweathermaps api which will get information about weather.
+
 3.Extract the result and use RBE to control the message. It will display or post to twitter only when the weather changed.
+
 4.I used switched node to check weather and according to that I will send the message based on temperature.
+
 5.I'm using websocket to display the message.
+
 6.I used http file to display the logo of the weather station website.
   
 ## Parameters   
