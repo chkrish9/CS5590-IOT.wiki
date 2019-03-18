@@ -1,12 +1,8 @@
 ### Video 
 https://www.youtube.com/watch?v=J833SwhMNb8&feature=youtu.be
 
-### Source Code Node Red
-https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Flow
-### Arduino
-https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Arduino
-### Python
-https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Python
+### Source Code
+https://github.com/chkrish9/CS5590-IOT/tree/master/ICP7
 
 ### Introduction
 Create an in class project (ICP 7) to simulate a Traffic Light and configure Raspberry Pie and Node Red. Raspberry Pie should send a message to Twitter. Using and integrating the led lights together with the Arduino and Node Red to make the light blink one after another. With the provided equipment we were able to simulate a Traffic Light and able to post a message to Twitter in Raspberry Pie using programming language Python. 
