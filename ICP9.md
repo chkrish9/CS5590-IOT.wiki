@@ -1,14 +1,8 @@
 ### Video
 https://www.youtube.com/watch?v=IWt67mrpLdk
 
-### Source Code Arduino
-https://github.com/Sang-Ly/ICP9/blob/master/ICP%209%20-%20Arduino
-
-### MIT APK KEY
-https://github.com/Sang-Ly/ICP9/blob/master/ICP9%20.apk
-
-### MIT AIA KEY
-https://github.com/Sang-Ly/ICP9/blob/master/ICP9.aia
+### Source Code
+https://github.com/chkrish9/CS5590-IOT/tree/master/ICP9
 
 ### Introduction
 Create an in class project (ICP 9) and turn on and off LED light use mobile device application. For the in class project (ICP 9) the idea is to create a notification using MIT App Inventor, Arduino, Barometer, Bluetooth detector, and mobile device application. Using the given Barometer sensor and Arduino, connected them to a power sources, Arduino code which will allow activating the Barometer sensor to output temperature data. From the received data, it is than transfer to MIT App Inventor which will allow Bluetooth connection to mobile device application. Before starting on ICP 9, first have to create a on and off button to switch the LED on or off via a mobile device application.
