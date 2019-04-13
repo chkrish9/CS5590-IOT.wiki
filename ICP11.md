@@ -39,5 +39,5 @@ The parameter we had to include in this in class project were the Motion Sensor,
  We simply activate both the led and motion detector using Arudino code and later integrate in MIT App Inventor, so we could transmit data to our mobile phone. And for our second portion of the assignment 
 
 ### Conclusion
-Conclusion for the in class project (ICP 12) we manage to fully complete both in class project: motion detector and transfer notification to mobile application and we created a lie detector using the aid of Arudino with pulse sensor and two led. 
+Conclusion for the in class project motion detector and transfer notification to mobile application.
 
