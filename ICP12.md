@@ -21,9 +21,13 @@ We used a similar method of the previous assignment to connect our Heartbeat Sen
 
 ### LIE DETECTOR
 <a href="http://tinypic.com?ref=2hwi5j6" target="_blank"><img src="http://i66.tinypic.com/2hwi5j6.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 This is how we connect our pulse sensor
+
 <a href="http://tinypic.com?ref=29sjkj" target="_blank"><img src="http://i65.tinypic.com/29sjkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 This is how to connect our two LED
+
 <a href="http://tinypic.com?ref=35klk53" target="_blank"><img src="http://i63.tinypic.com/35klk53.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Parameter
