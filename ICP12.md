@@ -30,7 +30,7 @@ This is how to connect our two LED
 We used and included the Pulse Sensor, two LED lights, and Arudino.
 
 ### Evaluation/Discussion
-Get it to fully functional before adding more component to the assignment. We simply activate both the led and motion detector using Arudino code and later integrate in MIT App Inventor, so we could transmit data to our mobile phone.
+We activate our pulse sensor and two led lights using Arudino. Afterward, we set a limit when the blue led should turn on and when the green led should turn on.
 
 ### Conclusion
 Conclusion for the in class project we manage to fully complete both in class project: motion detector and transfer notification to mobile application
