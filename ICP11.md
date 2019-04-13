@@ -8,7 +8,7 @@ https://github.com/chkrish9/CS5590-IOT/tree/master/ICP11
 https://www.youtube.com/watch?v=D4WltevOb48&feature=youtu.be
 
 ### Lie Detector Sources Code
-https://github.com/Sang-Ly/ICP-12/blob/master/sketch_apr12a_lie_detector.ino
+https://github.com/chkrish9/CS5590-IOT/tree/master/ICP12
 
 ### Introduction
 Create an in class project (ICP 12). For the first portion of the in class project, it is to create a motion detector using a Motion Sensor to receive signal when an object passes by (detecting body heat) and when a signal occur send an output to a mobile phone via Bluetooth and make a led light turn on while object is in view. The component that were needed to complete this in class project portion were a Motion Sensor, LED light, Arduino, Bluetooth, android phone and App Inventor. The last portion for this in class project were to create a lie detector using a Heartbeat Sensor. When the user heartbeat goes above (the set limit) a blue LED light will turn on until the user's heartbeat drop below the set limit. While the user's heartbeat are lower the set limit a green LED light will be lit. To complete this in class project we used two LED green and blue, Arduino, and a Heartbeat Sensor.
