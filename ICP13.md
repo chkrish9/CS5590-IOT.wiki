@@ -2,7 +2,7 @@
 https://www.youtube.com/watch?v=A52NNElc48o&feature=youtu.be
 
 ### Sources Code
-https://github.com/Sang-Ly/ICP-13/tree/master/ICP%2013
+https://github.com/chkrish9/CS5590-IOT/tree/master/ICP13/ICP%2013
 
 ### Introduction
 
